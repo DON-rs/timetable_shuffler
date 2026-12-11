@@ -1,6 +1,14 @@
+# Timetable for 1st Semester
+
 import random
 
-todos_arr = ["FM", "Coding", "Ricing"]
+todos_arr = [
+    "Team Project",
+    "Maths Sheets",
+    "Computer Engineering",
+    "Computer Architecture",
+    "Programming 1",
+]
 gym_arr = ["Chest", "Back", "Shoulders", "Arms", "Core", "Legs"]
 
 def frequency_distrib(task_arr):
@@ -15,7 +23,7 @@ def frequency_distrib(task_arr):
             else:
                 break
         except ValueError:
-            print(f"Input must be integer")
+            print("Input must be integer")
 
     total_slots = daily_slots * 7
     task_frequency = total_slots // len(task_arr) # Try to evenly spread slots
@@ -40,17 +48,17 @@ def frequency_distrib(task_arr):
                             print("Out of range, try again ...")
                             continue
                         elif priority_count == 0:
-                            print(f"Skipping to next task ...")
+                            print("Skipping to next task ...")
                             break
                         else:
                             task_frequency_table[task] += priority_count
                             remainder_slots -= priority_count
                             break
                     except ValueError:
-                        print(f"Input not an integer")
+                        print("Input not an integer")
             else:
                 break
-            
+
     return task_frequency_table
 
 def chunk_shuffle(original_freq):
@@ -93,7 +101,7 @@ def chunk_shuffle(original_freq):
     random.shuffle(chunk_list)
     for i in range(len(chunk_list)):
         print(f"Day {i+1}: {chunk_list[i]}")
-        
+
 while True:
     arr_option = input(
         "--- TASK GROUP ---\n"
@@ -108,10 +116,10 @@ while True:
             chosen_arr = todos_arr
         elif arr_option == "2":
             chosen_arr = gym_arr
-            
+
         chosen_freq = frequency_distrib(chosen_arr)
         chunk_shuffle(chosen_freq)
-        
+
         repeat_flag = input("Type n to exit: ")
         if repeat_flag.lower() == "n":
             break
