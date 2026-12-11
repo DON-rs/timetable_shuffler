@@ -2,13 +2,13 @@
 
 import random
 
-todos_arr = [
-    "Team Project",
-    "Maths Sheets",
-    "Computer Engineering",
-    "Computer Architecture",
-    "Programming 1",
-]
+# Uncomment todos_arr below to begin input
+# todos_arr = [
+#     "Maths",
+#     "Engineering",
+#     "Architecture",
+#     "Programming",
+# ]
 gym_arr = ["Chest", "Back", "Shoulders", "Arms", "Core", "Legs"]
 
 def frequency_distrib(task_arr):
