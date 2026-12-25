@@ -3,12 +3,12 @@
 import random
 
 # Uncomment todos_arr below to begin input
-# todos_arr = [
-#     "Maths",
-#     "Engineering",
-#     "Architecture",
-#     "Programming",
-# ]
+todos_arr = [
+    "Maths",
+    "Engineering",
+    "Architecture",
+    "Programming",
+]
 gym_arr = ["Chest", "Back", "Shoulders", "Arms", "Core", "Legs"]
 
 def frequency_distrib(task_arr):
